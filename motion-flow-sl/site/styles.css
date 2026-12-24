@@ -14,7 +14,7 @@ input,select,textarea{display:block;width:100%;font:inherit;padding:.7rem;margin
 footer{padding:2rem 7vw;background:var(--k);color:var(--l)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 :root[data-theme=dark]{color-scheme:dark;--k:#f4f2fa;--g:#bdb9c8;--s:#24212b;--b:#19171c;--l:#cfbef7}
-:root[data-theme=dark] footer{background:#100f13}header img{background:#fff;border-radius:12px;padding:4px}
+:root[data-theme=dark] footer{background:#3b354d}header img{background:#fff;border-radius:12px;padding:4px}
 :root[data-theme=dark] input,:root[data-theme=dark] textarea,:root[data-theme=dark] select{color:var(--k)}
 :root[data-theme=dark] .stage button:nth-child(2){color:#19171c}
 button.fill,button.on{color:#fff}details{background:var(--s);border:1px solid var(--l);border-radius:12px;padding:1rem;margin-bottom:.6rem}summary{cursor:pointer}#about .two{display:block;margin-bottom:3rem}#about .panel,#panel .panel{max-width:760px;margin:0 auto 2.5rem}#about>h1,#about>p,#about>h2,#about details,#services>h1{max-width:760px;margin-left:auto;margin-right:auto}.panel,details{transition:scale .25s,box-shadow .25s}.panel:hover,.panel:focus-within,details:hover,details:focus-within{scale:1.03;box-shadow:0 0 0 1px #32a3f0,0 0 28px 4px rgba(50,163,240,.45)}.panel:active,details:active{scale:1.015}.more{position:relative}#dots{border:0;padding:.2rem .8rem;font-size:1.5rem}#pop{position:absolute;right:0;top:110%;z-index:10;width:190px;padding:1rem;background:var(--s);border:1px solid var(--l);border-radius:14px;box-shadow:0 12px 30px #0003}#pop button{width:100%;margin-top:.5rem}

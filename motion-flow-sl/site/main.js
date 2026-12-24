@@ -9,7 +9,7 @@ const $=id=>document.getElementById(id);
 function show(i){$('panel').children[i].scrollIntoView()}
 function pick(i){const c=$('chips').children[i];c.className='on';c.setAttribute('aria-pressed',true)}
 S.forEach((s,i)=>{const d=document.createElement('div');d.className='panel';
-d.innerHTML=`<h2>${s[0]}</h2><p>${s[1]}</p><h3>What is included</h3><ul>${s[2].split('|').map(x=>'<li>'+x+'</li>').join('')}</ul><p><b>Suits:</b> ${s[3]}</p><p>Sample work: demonstration content coming soon.</p><button class="fill">Request a quote</button>`;
+d.innerHTML=`<h2>${s[0]}</h2><p>${s[1]}</p><h3>What is included</h3><ul>${s[2].split('|').map(x=>'<li>'+x+'</li>').join('')}</ul><p><b>Suits:</b> ${s[3]}</p><button class="fill">Request a quote</button>`;
 d.querySelector('button').onclick=()=>{pick(i);location.hash='contact'};$('panel').append(d);
 const c=document.createElement('button');c.textContent=s[0];c.type='button';c.setAttribute('aria-pressed',false);c.onclick=()=>c.setAttribute('aria-pressed',c.classList.toggle('on'));$('chips').append(c)});
 document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{location.hash='services';setTimeout(()=>show(+b.dataset.go),50)});
